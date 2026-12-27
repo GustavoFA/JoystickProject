@@ -1,0 +1,71 @@
+# ==========================================================
+# KiCad
+# ==========================================================
+# Automatic backups 
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+
+# Autosave and lock files
+_autosave-*
+\#auto_saved_files\#
+*.lck
+~*.lck
+
+# Local, per-user settings and caches (not part of the design)
+*.kicad_prl
+fp-info-cache
+*.kicad_sym-bak
+
+# Generated fabrication outputs 
+hardware/**/production/
+hardware/**/gerbers/
+hardware/**/fab/
+
+# ==========================================================
+# FreeCAD
+# ==========================================================
+*.FCStd1
+*.FCBak
+
+# ==========================================================
+# ESP-IDF (firmware)
+# ==========================================================
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# ==========================================================
+# Python (tools, scripts)
+# ==========================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ==========================================================
+# Secrets and local config
+# ==========================================================
+.env
+*.env
+**/secrets.h
+
+# ==========================================================
+# Editors / IDEs
+# ==========================================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# ==========================================================
+# Operating systems
+# ==========================================================
+.DS_Store
+Thumbs.db
+desktop.ini

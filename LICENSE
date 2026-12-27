@@ -1,0 +1,8 @@
+This project uses different licenses for each part:
+
+- Firmware and tools (firmware/, tools/): MIT
+- Hardware and mechanical designs (hardware/, mechanical/): CERN-OHL-S-2.0
+- Documentation and images (docs/): CC-BY-SA-4.0
+
+Full license texts are in the LICENSES/ folder.
+Copyright (c) 2026 Gustavo Freitas
