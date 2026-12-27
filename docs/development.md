@@ -5,7 +5,7 @@
 | Tool | Version | Used for |
 |---|---|---|
 | Python | 3.10+ (tested with 3.14) | Scripts, license checks |
-| ESP-IDF | TBD | Firmware |
+| ESP-IDF | 6.0.2 | Firmware |
 | KiCad | TBD | Schematics and PCB |
 | FreeCAD | TBD | Casing (3D design) |
 
