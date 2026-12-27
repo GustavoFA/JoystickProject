@@ -37,6 +37,8 @@ build/
 sdkconfig
 sdkconfig.old
 managed_components/
+**/.vscode/*
+!**/.vscode/extensions.json
 
 # ==========================================================
 # Python (tools, scripts)
