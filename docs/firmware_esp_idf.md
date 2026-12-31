@@ -47,7 +47,7 @@ idf.py -C firmware/controller build
 | `idf.py size` | Show memory usage of the firmware |
 | `idf.py fullclean` | Delete the build folder (next build starts from scratch) |
 
-Exit the monitor with **`Ctrl + ]`**.
+Exit the monitor with **`Ctrl + [`**.
 
 ## 4. Finding the serial port
 

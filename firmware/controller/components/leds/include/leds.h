@@ -22,15 +22,22 @@ typedef enum {
 
 /**
  * @brief Initialize the status LED (LEDC PWM on the RGB pins).
- * @return ESP_OK on success, or an error code.
+ *
+ * The LED starts off.
+ *
+ * @return ESP_OK on success, or an error code from the LEDC driver.
  */
-esp_err_t led_init(void);
+esp_err_t leds_init(void);
 
 /**
  * @brief Show a state on the LED.
+ *
+ * @note First version: blinking patterns are not implemented yet,
+ *       blinking states are shown with a solid color.
+ *
  * @param state State to display.
  */
-void led_set(led_state_t state);
+void leds_set(led_state_t state);
 
 #ifdef __cplusplus
 }
