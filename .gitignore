@@ -1,7 +1,7 @@
 # ==========================================================
 # KiCad
 # ==========================================================
-# Automatic backups 
+# Automatic backups
 *-backups/
 *.bak
 *.kicad_pcb-bak
@@ -19,7 +19,7 @@ _autosave-*
 fp-info-cache
 *.kicad_sym-bak
 
-# Generated fabrication outputs 
+# Generated fabrication outputs
 hardware/**/production/
 hardware/**/gerbers/
 hardware/**/fab/
