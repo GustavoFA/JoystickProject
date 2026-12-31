@@ -22,6 +22,7 @@ Brainstorming and defining the features and requirements of the controller.
 | Analog sticks | 2 | Hall-effect sensors |
 | Pause / Select | 2 | Push buttons |
 | Power | 1 | On/off push button |
+| LED | 1 | RGB LED for status indication |
 | Connection mode switch | 1 | ESP-NOW (via dongle) or BLE |
 
 - **MCU:** ESP32 (Wi-Fi/ESP-NOW and BLE on a single chip). The exact variant is still to be defined.

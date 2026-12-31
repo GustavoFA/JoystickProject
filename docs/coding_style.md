@@ -18,7 +18,7 @@ since ESP-IDF itself is not MISRA-compliant.
 
 | Rule | Example |
 |---|---|
-| Module prefix on every public name | `buttons_init()`, `status_led_set()` |
+| Module prefix on every public name | `buttons_init()`, `led_set()` |
 | `static` for everything internal to a file | `static uint32_t s_state;` |
 | Fixed-width integer types | `uint8_t`, `int16_t` |
 | No magic numbers | `#define DEBOUNCE_MS (20U)` |
