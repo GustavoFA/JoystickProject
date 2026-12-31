@@ -14,26 +14,27 @@ extern "C" {
  */
 typedef enum {
     LED_STATE_POWER_ON,      /**< Solid green */
-    LED_STATE_NOT_CONNECTED, /**< Blinking blue */
-    LED_STATE_CONNECTED,     /**< Blue blink, then green */
-    LED_STATE_LOW_BATTERY,   /**< Blinking green */
+    LED_STATE_NOT_CONNECTED, /**< Slow blinking blue */
+    LED_STATE_CONNECTED,     /**< Three fast blue blinks, then solid green */
+    LED_STATE_LOW_BATTERY,   /**< Fast blinking green */
     LED_STATE_CHARGING,      /**< Solid red */
+    LED_STATE_COUNT          /**< Number of states (not a valid state) */
 } led_state_t;
 
 /**
- * @brief Initialize the status LED (LEDC PWM on the RGB pins).
+ * @brief Initialize the status LED (LEDC PWM on the RGB pins and the blink timer).
  *
  * The LED starts off.
  *
- * @return ESP_OK on success, or an error code from the LEDC driver.
+ * @return ESP_OK on success, or an error code from the LEDC or esp_timer drivers.
  */
 esp_err_t leds_init(void);
 
 /**
  * @brief Show a state on the LED.
  *
- * @note First version: blinking patterns are not implemented yet,
- *       blinking states are shown with a solid color.
+ * Safe to call from any task. Setting the state that is already active does nothing,
+ * so a running blink pattern is not restarted.
  *
  * @param state State to display.
  */

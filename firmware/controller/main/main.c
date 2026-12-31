@@ -12,7 +12,7 @@
 static const char *TAG = "main";
 
 /* Temporary test: cycle through all LED states. Remove once the LED driver is validated. */
-#define TEST_STATE_PERIOD_MS (2000U)
+#define TEST_STATE_PERIOD_MS (3000U)
 
 void app_main(void)
 {
