@@ -10,7 +10,7 @@ The project is divided into two stages: the Evaluation Kit (EVK) and the Product
 
 ### Status
 
-Brainstorming and defining the features and requirements of the controller.
+Firmware in progress: status LED driver done, push buttons next. Hardware on breadboard (ESP32 DevKit).
 
 ### Planned features
 
@@ -19,7 +19,7 @@ Brainstorming and defining the features and requirements of the controller.
 | Action buttons | 4 | Push buttons |
 | D-pad | 4 | Push buttons |
 | Shoulder triggers | 4 | Side buttons |
-| Analog sticks | 2 | Hall-effect sensors |
+| Analog sticks | 2 | Potentiometer joystick modules |
 | Pause / Select | 2 | Push buttons |
 | Power | 1 | On/off push button |
 | LED | 1 | RGB LED for status indication |
@@ -27,6 +27,8 @@ Brainstorming and defining the features and requirements of the controller.
 
 - **MCU:** ESP32 (Wi-Fi/ESP-NOW and BLE on a single chip). The exact variant is still to be defined.
 - **Firmware:** ESP-IDF with FreeRTOS.
+
+Detailed requirements: [docs/evk/requirements.md](docs/evk/requirements.md)
 
 ## Product Version (PV)
 
