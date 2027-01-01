@@ -11,3 +11,9 @@
 #define BOARD_LED_G_GPIO     GPIO_NUM_26
 #define BOARD_LED_B_GPIO     GPIO_NUM_27
 #define BOARD_LED_ACTIVE_LOW (0) /* 1 = common anode, 0 = common cathode */
+
+/* Action buttons (to GND, internal pull-up: pressed = low) */
+#define BOARD_BTN_A_GPIO GPIO_NUM_13
+#define BOARD_BTN_B_GPIO GPIO_NUM_14
+#define BOARD_BTN_X_GPIO GPIO_NUM_16
+#define BOARD_BTN_Y_GPIO GPIO_NUM_17

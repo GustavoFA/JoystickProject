@@ -1,0 +1,5 @@
+# Target chip
+CONFIG_IDF_TARGET="esp32"
+
+# 1 ms tick: needed for the 5 ms input task period
+CONFIG_FREERTOS_HZ=1000
