@@ -18,6 +18,7 @@ typedef enum {
     LED_STATE_CONNECTED,     /**< Three fast blue blinks, then solid green */
     LED_STATE_LOW_BATTERY,   /**< Fast blinking green */
     LED_STATE_CHARGING,      /**< Solid red */
+    LED_STATE_OFF,           /**< LED off (before deep sleep) */
     LED_STATE_COUNT          /**< Number of states (not a valid state) */
 } led_state_t;
 

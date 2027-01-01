@@ -8,11 +8,13 @@
 #include "input_task.h"
 #include "leds.h"
 #include "mode_switch.h"
+#include "power.h"
 
 static const char *TAG = "main";
 
 void app_main(void)
 {
+    ESP_ERROR_CHECK(power_init());
     ESP_ERROR_CHECK(leds_init());
     ESP_ERROR_CHECK(buttons_init());
     ESP_ERROR_CHECK(mode_switch_init());
