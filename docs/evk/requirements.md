@@ -2,7 +2,7 @@
 
 ## Status LED
 
-The EVK has one RGB LED (common anode) used to show the controller state.
+The EVK has one RGB LED (common cathode) used to show the controller state.
 
 | State | Color | Pattern | Timing |
 |---|---|---|---|
