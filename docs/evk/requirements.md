@@ -40,3 +40,23 @@ The EVK has one RGB LED (common cathode) used to show the controller state.
 - **Deep sleep is not a true power-off.** On the EVK (ESP32 DevKit), the voltage regulator and the
   USB-serial chip still draw power. A real on/off for the final controller needs a power-latch
   circuit on the PV board.
+
+## Analog sticks
+
+| Item | Value |
+|---|---|
+| Pins (left stick) | X = GPIO 34, Y = GPIO 35 (ADC1) |
+| Pins (right stick, not wired yet) | X = GPIO 32, Y = GPIO 36 (ADC1) |
+| Stick click (left, `BTN_L3`) | SW pin on GPIO 18 (to GND when pressed, internal pull-up) |
+| Supply | 3.3 V (the ESP32 ADC does not read above ~3.1 V) |
+| Output range | -32767 to +32767 per axis, 0 = center (+x = right, +y = up) |
+| Center | Measured at boot (sticks must not be touched during boot) |
+| Deadzone | About 8% of full scale |
+| Filter | Exponential moving average (1/4 of each new sample) |
+
+### Notes
+
+- **ADC1 only:** ADC2 cannot be read while Wi-Fi/ESP-NOW or BLE is active.
+- **Range per module:** potentiometer modules rarely reach 0 and 4095. The real `raw_min` / `raw_max`
+  of each axis are measured with `INPUT_LOG_STICK_RAW` and set in `s_cfg` in `sticks.c`.
+- The EVK currently uses potentiometer modules. Hall-effect sensors are the goal for the PV.
