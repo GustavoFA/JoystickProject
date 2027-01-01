@@ -18,6 +18,9 @@
 #define BOARD_BTN_X_GPIO GPIO_NUM_16
 #define BOARD_BTN_Y_GPIO GPIO_NUM_17
 
+/* Stick click buttons (joystick module SW pin, to GND when pressed, internal pull-up) */
+#define BOARD_BTN_L3_GPIO GPIO_NUM_18
+
 /* Connection mode switch (SPDT: common to GPIO, one side to GND, other side open).
  * Internal pull-up: switch to GND = low = BLE, switch open = high = ESP-NOW. */
 #define BOARD_MODE_SW_GPIO GPIO_NUM_4
@@ -26,4 +29,8 @@
  * Must be an RTC-capable GPIO to wake the chip from deep sleep. */
 #define BOARD_BTN_POWER_GPIO GPIO_NUM_33
 
-/* Reserved for the analog sticks (ADC1, works with the radio on): GPIO 32, 34, 35, 36. Spare: GPIO 39. */
+/* Analog sticks (ADC1 only: ADC2 cannot be used while the radio is on).
+ * Stick modules must be powered from 3.3 V (the ADC does not read above ~3.1 V). */
+#define BOARD_STICK_L_X_GPIO GPIO_NUM_34
+#define BOARD_STICK_L_Y_GPIO GPIO_NUM_35
+/* Right stick (not wired yet): X = GPIO 32, Y = GPIO 36. Spare: GPIO 39. */

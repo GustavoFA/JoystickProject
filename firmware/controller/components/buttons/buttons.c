@@ -21,10 +21,8 @@ typedef struct {
 
 /* Wired buttons. To add a button: define its pin in board.h and add one line here. */
 static const button_map_t s_buttons[] = {
-    {BTN_A, BOARD_BTN_A_GPIO},
-    {BTN_B, BOARD_BTN_B_GPIO},
-    {BTN_X, BOARD_BTN_X_GPIO},
-    {BTN_Y, BOARD_BTN_Y_GPIO},
+    {BTN_A, BOARD_BTN_A_GPIO}, {BTN_B, BOARD_BTN_B_GPIO},   {BTN_X, BOARD_BTN_X_GPIO},
+    {BTN_Y, BOARD_BTN_Y_GPIO}, {BTN_L3, BOARD_BTN_L3_GPIO},
 };
 
 #define BUTTONS_WIRED_COUNT (sizeof(s_buttons) / sizeof(s_buttons[0]))

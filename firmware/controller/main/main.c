@@ -9,6 +9,7 @@
 #include "leds.h"
 #include "mode_switch.h"
 #include "power.h"
+#include "sticks.h"
 
 static const char *TAG = "main";
 
@@ -18,6 +19,7 @@ void app_main(void)
     ESP_ERROR_CHECK(leds_init());
     ESP_ERROR_CHECK(buttons_init());
     ESP_ERROR_CHECK(mode_switch_init());
+    ESP_ERROR_CHECK(sticks_init()); /* Do not touch the sticks during boot: center is calibrated here */
 
     leds_set(LED_STATE_POWER_ON);
 

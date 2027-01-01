@@ -27,6 +27,8 @@ typedef enum {
     BTN_R2,
     BTN_START,
     BTN_SELECT,
+    BTN_L3,   /**< Left stick click */
+    BTN_R3,   /**< Right stick click */
     BTN_COUNT /**< Number of buttons (not a valid button) */
 } button_id_t;
 

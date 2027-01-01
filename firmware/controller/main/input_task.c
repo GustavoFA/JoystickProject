@@ -14,6 +14,7 @@
 #include "gamepad_report.h"
 #include "leds.h"
 #include "power.h"
+#include "sticks.h"
 
 static const char *TAG = "input";
 
@@ -22,6 +23,13 @@ static const char *TAG = "input";
 #define INPUT_TASK_STACK_BYTES (3072U)
 #define INPUT_TASK_PRIORITY    (5U)
 #define INPUT_TASK_CORE        (1) /* Keep away from the radio stack, which runs on core 0 */
+
+/* Stick logging: log when an axis moves more than this (avoids flooding the log) */
+#define INPUT_STICK_LOG_THRESHOLD (2000)
+
+/* Set to 1 to log raw ADC values every INPUT_RAW_LOG_PERIOD_MS, to measure raw_min / raw_max of a module */
+#define INPUT_LOG_STICK_RAW     (0)
+#define INPUT_RAW_LOG_PERIOD_MS (200U)
 
 #define POWER_OFF_HOLD_MS     (2000U) /* Hold the power button this long to turn off */
 #define POWER_RELEASE_POLL_MS (10U)
@@ -98,22 +106,83 @@ static void check_power_button(void)
     }
 }
 
+static int32_t abs_diff(int16_t a, int16_t b)
+{
+    const int32_t diff = (int32_t)a - (int32_t)b;
+
+    return (diff < 0) ? -diff : diff;
+}
+
+/**
+ * @brief Log the report when the buttons change or a stick moves more than INPUT_STICK_LOG_THRESHOLD.
+ */
+static void log_report(const gamepad_report_t *report)
+{
+    static gamepad_report_t s_logged = {0};
+
+    const bool buttons_changed = (report->buttons != s_logged.buttons);
+    const bool sticks_moved = (abs_diff(report->lx, s_logged.lx) > INPUT_STICK_LOG_THRESHOLD) ||
+                              (abs_diff(report->ly, s_logged.ly) > INPUT_STICK_LOG_THRESHOLD) ||
+                              (abs_diff(report->rx, s_logged.rx) > INPUT_STICK_LOG_THRESHOLD) ||
+                              (abs_diff(report->ry, s_logged.ry) > INPUT_STICK_LOG_THRESHOLD);
+
+    if (buttons_changed || sticks_moved) {
+        ESP_LOGI(TAG, "buttons: 0x%04lx  L: %6d %6d  R: %6d %6d", (unsigned long)report->buttons, report->lx,
+                 report->ly, report->rx, report->ry);
+        s_logged = *report;
+    }
+}
+
+#if INPUT_LOG_STICK_RAW
+/**
+ * @brief Periodically log raw ADC values of the left stick (calibration helper).
+ */
+static void log_stick_raw(void)
+{
+    static uint32_t s_elapsed_ms = 0U;
+
+    s_elapsed_ms += INPUT_TASK_PERIOD_MS;
+
+    if (s_elapsed_ms >= INPUT_RAW_LOG_PERIOD_MS) {
+        stick_raw_t raw;
+
+        s_elapsed_ms = 0U;
+        if (sticks_read_raw(STICK_LEFT, &raw) == ESP_OK) {
+            ESP_LOGI(TAG, "left stick raw: x=%4d y=%4d", raw.x, raw.y);
+        }
+    }
+}
+#endif
+
 static void input_task(void *arg)
 {
     (void)arg;
 
     const TickType_t period = pdMS_TO_TICKS(INPUT_TASK_PERIOD_MS);
     TickType_t last_wake = xTaskGetTickCount();
-    uint32_t last_logged = 0U;
+    gamepad_report_t report = {0};
 
     for (;;) {
+        stick_pos_t left = {0, 0};
+        stick_pos_t right = {0, 0};
+
         debounce(buttons_read_raw());
         check_power_button();
 
-        if (s_stable != last_logged) {
-            ESP_LOGI(TAG, "buttons: 0x%04lx", (unsigned long)s_stable);
-            last_logged = s_stable;
-        }
+        (void)sticks_read(STICK_LEFT, &left); /* Unwired sticks return {0, 0} */
+        (void)sticks_read(STICK_RIGHT, &right);
+
+        report.buttons = s_stable;
+        report.lx = left.x;
+        report.ly = left.y;
+        report.rx = right.x;
+        report.ry = right.y;
+
+        log_report(&report);
+
+#if INPUT_LOG_STICK_RAW
+        log_stick_raw();
+#endif
 
         vTaskDelayUntil(&last_wake, period);
     }

@@ -10,9 +10,9 @@ extern "C" {
 #endif
 
 /**
- * @brief Create the input task (reads and debounces the buttons at a fixed period).
+ * @brief Create the input task (reads the buttons and sticks at a fixed period).
  *
- * buttons_init() must be called before.
+ * buttons_init(), sticks_init() and power_init() must be called before.
  *
  * @return ESP_OK on success, ESP_ERR_NO_MEM if the task could not be created.
  */
