@@ -17,3 +17,7 @@
 #define BOARD_BTN_B_GPIO GPIO_NUM_14
 #define BOARD_BTN_X_GPIO GPIO_NUM_16
 #define BOARD_BTN_Y_GPIO GPIO_NUM_17
+
+/* Connection mode switch (SPDT: common to GPIO, one side to GND, other side open).
+ * Internal pull-up: switch to GND = low = BLE, switch open = high = ESP-NOW. */
+#define BOARD_MODE_SW_GPIO GPIO_NUM_4
