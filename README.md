@@ -10,22 +10,27 @@ The project is divided into two stages: the Evaluation Kit (EVK) and the Product
 
 ### Status
 
-Firmware in progress: status LED driver done, push buttons next. Hardware on breadboard (ESP32 DevKit).
+The current focus is the EVK hardware.
+
+- **Hardware:** schematic and PCB layout in progress (KiCad). Current prototype on breadboard (ESP32 DevKit).
+- **Firmware:** status LED driver done, push buttons next.
 
 ### Planned features
 
-| Feature | Quantity | Notes |
-|---|---|---|
-| Action buttons | 4 | Push buttons |
-| D-pad | 4 | Push buttons |
-| Shoulder triggers | 4 | Side buttons |
-| Analog sticks | 2 | Potentiometer joystick modules |
-| Pause / Select | 2 | Push buttons |
-| Power | 1 | On/off push button |
-| LED | 1 | RGB LED for status indication |
-| Connection mode switch | 1 | ESP-NOW (via dongle) or BLE |
+| Feature | Quantity | Control interface | Notes |
+|---|---|---|---|
+| Action buttons | 4 | A, B, X, Y | Push buttons |
+| Direction pad | 4 | Right, Left, Up, Down | Push buttons |
+| Bumpers | 2 | R1, L1 | Side buttons |
+| Triggers | 2 | R2, L2 | Rotary potentiometers |
+| Analog sticks | 2 | X, Y, L3, R3 | Potentiometer joystick modules with push button |
+| Pause / Select | 2 | Pause, Select | Push buttons |
+| Power | 1 | On/off, control menu | Push button |
+| LED | 1 | Status indication | RGB LED, combined with the power button |
+| Mode switch | 1 | ESP-NOW (via dongle) or BLE | Selects the connection mode |
 
 - **MCU:** ESP32 (Wi-Fi/ESP-NOW and BLE on a single chip). The exact variant is still to be defined.
+- **Button inputs:** two 74HC165 shift registers read the 14 buttons (action, direction pad, bumpers, L3/R3, Pause/Select) to save GPIOs. The power button has its own GPIO.
 - **Firmware:** ESP-IDF with FreeRTOS.
 
 Detailed requirements: [docs/evk/requirements.md](docs/evk/requirements.md)
@@ -35,6 +40,13 @@ Detailed requirements: [docs/evk/requirements.md](docs/evk/requirements.md)
 ### Status
 
 Not started yet.
+
+### Planned features
+
+Planned for the first version, in addition to the EVK features:
+
+- Rumble motors
+- Battery level monitoring
 
 ## Repository Structure
 
