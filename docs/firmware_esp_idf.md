@@ -69,7 +69,7 @@ If you omit `-p`, `idf.py` tries to detect the port automatically.
 | `idf.py: command not found` | Environment not loaded. Run `get_idf` (step 1). |
 | `CMakeLists.txt not found in project directory` | Wrong folder. Run inside `firmware/controller` or use `-C` (step 2). |
 | `Permission denied: '/dev/ttyUSB0'` | Your user is not in the `dialout` group. Run `sudo usermod -aG dialout $USER`, then log out and back in. |
-| `No module named 'idf_component_manager'` | ESP-IDF Python environment is incomplete. Reinstall its requirements (see [development.md](development.md)). |
+| `No module named 'idf_component_manager'` | ESP-IDF Python environment is incomplete. Run `~/.espressif/v6.0.2/esp-idf/install.sh esp32`, then load the environment again (step 1). |
 | Flashing fails with `Failed to connect` | Hold the **BOOT** button on the board while flashing starts, then release it. |
 | Build fails after renaming files or components | Run `idf.py fullclean`, then build again. |
 

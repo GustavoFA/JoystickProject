@@ -6,7 +6,7 @@
 |---|---|---|
 | Python | 3.10+ (tested with 3.14) | Scripts, license checks |
 | ESP-IDF | 6.0.2 | Firmware |
-| KiCad | TBD | Schematics and PCB |
+| KiCad | 10 | Schematics and PCB |
 | FreeCAD | TBD | Casing (3D design) |
 
 Use the same major version of KiCad and FreeCAD. Files saved by newer versions may not open in older ones.
@@ -32,4 +32,4 @@ Until source files get SPDX headers, this command reports missing information. T
 
 ## Firmware
 
-Setup and build instructions will be added with the first firmware version.
+Build, flash and debug commands: see [firmware_esp_idf.md](firmware_esp_idf.md).

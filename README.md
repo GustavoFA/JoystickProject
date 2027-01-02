@@ -12,7 +12,7 @@ The project is divided into two stages: the Evaluation Kit (EVK) and the Product
 
 The current focus is the EVK hardware.
 
-- **Hardware:** schematic and PCB layout in progress (KiCad). Current prototype on breadboard (ESP32 DevKit).
+- **Hardware:** schematic and PCB layout complete (KiCad), boards not ordered or tested yet. Current prototype on breadboard (ESP32 DevKit).
 - **Firmware:** status LED driver done, push buttons next.
 
 ### Planned features
@@ -26,10 +26,10 @@ The current focus is the EVK hardware.
 | Analog sticks | 2 | X, Y, L3, R3 | Potentiometer joystick modules with push button |
 | Pause / Select | 2 | Pause, Select | Push buttons |
 | Power | 1 | On/off, control menu | Push button |
-| LED | 1 | Status indication | RGB LED, combined with the power button |
+| LED | 1 | Status indication | RGB LED, above the power button |
 | Mode switch | 1 | ESP-NOW (via dongle) or BLE | Selects the connection mode |
 
-- **MCU:** ESP32 (Wi-Fi/ESP-NOW and BLE on a single chip). The exact variant is still to be defined.
+- **MCU:** ESP32 (Wi-Fi/ESP-NOW and BLE on a single chip). The EVK uses a 30-pin ESP32 DevKit V1. The variant for the PV is still to be defined.
 - **Button inputs:** two 74HC165 shift registers read the 14 buttons (action, direction pad, bumpers, L3/R3, Pause/Select) to save GPIOs. The power button has its own GPIO.
 - **Firmware:** ESP-IDF with FreeRTOS.
 
