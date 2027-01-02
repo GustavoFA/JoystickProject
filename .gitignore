@@ -7,6 +7,7 @@
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-bak
+.history/
 
 # Autosave and lock files
 _autosave-*
