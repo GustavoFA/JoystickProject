@@ -1,0 +1,25 @@
+# Formatting close to the ESP-IDF code style
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 120
+
+# Function braces on a new line, control statements on the same line
+BreakBeforeBraces: Linux
+
+# Always use braces and never put short blocks on one line (BARR-C)
+InsertBraces: true
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+
+IndentCaseLabels: true
+PointerAlignment: Right
+SpaceBeforeParens: ControlStatements
+AlignConsecutiveMacros: Consecutive
+AlignTrailingComments: true
+
+# Include order matters in embedded code: keep it as written
+SortIncludes: Never
