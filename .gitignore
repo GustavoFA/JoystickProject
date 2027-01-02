@@ -13,6 +13,7 @@ _autosave-*
 \#auto_saved_files\#
 *.lck
 ~*.lck
+_restore_backup_*/
 
 # Local, per-user settings and caches (not part of the design)
 *.kicad_prl
