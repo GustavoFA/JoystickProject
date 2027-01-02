@@ -2931,615 +2931,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EVK:R_Network08"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "RN"
-				(at -12.7 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Network08"
-				(at 10.16 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_THT:R_Array_SIP9"
-				(at 12.065 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "8 resistor network, star topology, bussed resistors, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R network star-topology"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R?Array?SIP*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Network08_0_1"
-				(rectangle
-					(start -11.43 -3.175)
-					(end 8.89 3.175)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -10.922 1.524)
-					(end -9.398 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -10.16 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.16 1.524) (xy -10.16 2.286) (xy -7.62 2.286) (xy -7.62 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.16 -2.54) (xy -10.16 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -8.382 1.524)
-					(end -6.858 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -7.62 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.524) (xy -7.62 2.286) (xy -5.08 2.286) (xy -5.08 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -2.54) (xy -7.62 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -5.842 1.524)
-					(end -4.318 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 1.524) (xy -5.08 2.286) (xy -2.54 2.286) (xy -2.54 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -5.08 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.302 1.524)
-					(end -1.778 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.524) (xy -2.54 2.286) (xy 0 2.286) (xy 0 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 1.524)
-					(end 0.762 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 0 2.286) (xy 2.54 2.286) (xy 2.54 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 1.778 1.524)
-					(end 3.302 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.524) (xy 2.54 2.286) (xy 5.08 2.286) (xy 5.08 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 4.318 1.524)
-					(end 5.842 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.08 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.524) (xy 5.08 2.286) (xy 7.62 2.286) (xy 7.62 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 6.858 1.524)
-					(end 8.382 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 7.62 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_Network08_1_1"
-				(pin passive line
-					(at -10.16 5.08 270)
-					(length 2.54)
-					(name "common"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -5.08 90)
-					(length 1.27)
-					(name "R1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -5.08 90)
-					(length 1.27)
-					(name "R2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 90)
-					(length 1.27)
-					(name "R3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -5.08 90)
-					(length 1.27)
-					(name "R4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "R5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 1.27)
-					(name "R6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 90)
-					(length 1.27)
-					(name "R7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 1.27)
-					(name "R8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "EVK:R_Potentiometer"
 			(pin_names
 				(offset 1.016)
@@ -4350,16 +3741,100 @@
 		(uuid "06096316-9568-5ac7-855e-2681efdc9c49")
 	)
 	(junction
+		(at 105.41 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b311c38-c6f8-48cc-99c1-27c0edc027bb")
+	)
+	(junction
+		(at 210.82 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c7bb072-ef07-4785-9085-fca153711c2c")
+	)
+	(junction
+		(at 105.41 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "388431c3-246e-45f7-b403-e7ea4df69f31")
+	)
+	(junction
+		(at 210.82 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ec412e1-bde7-40d4-ac09-c061e0b6968f")
+	)
+	(junction
 		(at 25.4 255.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60ee2930-de42-555c-8c08-bea141d6b4b0")
 	)
 	(junction
+		(at 105.41 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6df4aab3-c1d3-4d04-9648-ec65d0f75740")
+	)
+	(junction
+		(at 105.41 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71619efa-aa31-44e2-866f-686b3a756ca1")
+	)
+	(junction
+		(at 210.82 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7325d505-8d6e-46df-a8d2-09d3b1da52ae")
+	)
+	(junction
+		(at 210.82 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "788403f8-fc54-4aed-b8da-4230a6ccef78")
+	)
+	(junction
+		(at 105.41 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a1ec2ff-0388-49be-b221-db618b95139a")
+	)
+	(junction
+		(at 105.41 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8db560e0-5548-4be7-bf78-9cd73dd215fd")
+	)
+	(junction
+		(at 210.82 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3902dd9-c86a-47c5-b561-b00145f3e083")
+	)
+	(junction
+		(at 105.41 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba55af5c-9443-40ec-bb81-a6fa78021458")
+	)
+	(junction
 		(at 35.56 255.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0053f7c-8a3b-5c1a-a2fe-ffe0a81ea327")
+	)
+	(junction
+		(at 210.82 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3753d26-8206-4243-a288-accf32079823")
+	)
+	(junction
+		(at 210.82 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f962782c-992c-4145-b38f-418129bc5331")
 	)
 	(no_connect
 		(at 54.61 62.23)
@@ -4427,6 +3902,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 156.21) (xy 184.15 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "015f97f4-dfad-4a7e-b9fe-a76eeac15427")
+	)
+	(wire
+		(pts
 			(xy 311.15 132.08) (xy 308.61 132.08)
 		)
 		(stroke
@@ -4457,13 +3942,13 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 160.02) (xy 81.28 162.56)
+			(xy 105.41 149.86) (xy 105.41 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "091fcbc6-707d-53f2-b9c7-b012434ca17e")
+		(uuid "06cc215c-5ae3-4e4f-a6b0-3caf94af9694")
 	)
 	(wire
 		(pts
@@ -4474,26 +3959,6 @@
 			(type default)
 		)
 		(uuid "0bcc9fdf-795c-508a-a24a-d4dce5032616")
-	)
-	(wire
-		(pts
-			(xy 96.52 160.02) (xy 96.52 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c2cc80e-003a-507b-bddf-fc37e93cdf17")
-	)
-	(wire
-		(pts
-			(xy 191.77 160.02) (xy 191.77 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d2794ba-eb9d-5a76-8685-b4a5415c8c23")
 	)
 	(wire
 		(pts
@@ -4517,6 +3982,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 172.72) (xy 97.79 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1332939b-71d2-4d88-b936-2becc6428b7a")
+	)
+	(wire
+		(pts
 			(xy 54.61 64.77) (xy 49.53 64.77)
 		)
 		(stroke
@@ -4524,16 +3999,6 @@
 			(type default)
 		)
 		(uuid "13ac7a95-68cc-576c-b35f-0d7b60c32c4f")
-	)
-	(wire
-		(pts
-			(xy 88.9 160.02) (xy 88.9 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "142c8bbc-ffea-5254-8e88-4811cba5899a")
 	)
 	(wire
 		(pts
@@ -4547,6 +4012,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 171.45) (xy 184.15 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15d1ec1c-a1ee-4c51-ae94-afe6ba0c5f23")
+	)
+	(wire
+		(pts
 			(xy 82.55 264.16) (xy 93.98 264.16)
 		)
 		(stroke
@@ -4557,16 +4032,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 160.02) (xy 99.06 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18212d24-d63e-5adf-9308-207be90ccb04")
-	)
-	(wire
-		(pts
 			(xy 223.52 87.63) (xy 223.52 90.17)
 		)
 		(stroke
@@ -4574,6 +4039,16 @@
 			(type default)
 		)
 		(uuid "1862aeb8-c90f-5f78-90a7-dfb606ec0b1a")
+	)
+	(wire
+		(pts
+			(xy 210.82 165.1) (xy 210.82 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dab77f6-48c4-4569-a136-51855dcc07b3")
 	)
 	(wire
 		(pts
@@ -4614,16 +4089,6 @@
 			(type default)
 		)
 		(uuid "25c534d5-5f20-54d8-a8cb-78bfd23ba8ef")
-	)
-	(wire
-		(pts
-			(xy 196.85 160.02) (xy 196.85 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2744962d-e3b3-5956-ad96-c62b0dc62a84")
 	)
 	(wire
 		(pts
@@ -4674,6 +4139,16 @@
 			(type default)
 		)
 		(uuid "298a14ec-0a50-5201-9360-bc3b208ea05e")
+	)
+	(wire
+		(pts
+			(xy 186.69 158.75) (xy 186.69 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a6df442-49eb-43ce-aedb-2673e957f084")
 	)
 	(wire
 		(pts
@@ -4747,6 +4222,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 158.75) (xy 186.69 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378e2b13-7854-4a91-a668-cb6b1ada7829")
+	)
+	(wire
+		(pts
 			(xy 162.56 40.64) (xy 160.02 40.64)
 		)
 		(stroke
@@ -4787,6 +4272,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 190.5) (xy 196.85 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ae02463-a77f-4c87-836a-70535f5ce97e")
+	)
+	(wire
+		(pts
 			(xy 54.61 54.61) (xy 49.53 54.61)
 		)
 		(stroke
@@ -4794,6 +4289,16 @@
 			(type default)
 		)
 		(uuid "3c01cd02-5fe2-5216-b596-a741f3eb02d9")
+	)
+	(wire
+		(pts
+			(xy 199.39 173.99) (xy 199.39 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8ee3e6-0f40-4d62-8a93-488a85f8983e")
 	)
 	(wire
 		(pts
@@ -4827,6 +4332,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 182.88) (xy 210.82 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da5eeb7-18d6-416f-a30f-e41a1fe2bfa7")
+	)
+	(wire
+		(pts
 			(xy 95.25 59.69) (xy 100.33 59.69)
 		)
 		(stroke
@@ -4847,6 +4362,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 128.27) (xy 210.82 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42cf401a-fc6a-480d-bd1c-dcb8405428d3")
+	)
+	(wire
+		(pts
 			(xy 162.56 88.9) (xy 160.02 88.9)
 		)
 		(stroke
@@ -4857,13 +4382,43 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 160.02) (xy 184.15 162.56)
+			(xy 203.2 190.5) (xy 196.85 190.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4a256426-9780-5c01-ac62-afef34fa1c91")
+		(uuid "4864add1-8a6d-4f21-83e8-39651286ddf2")
+	)
+	(wire
+		(pts
+			(xy 92.71 149.86) (xy 97.79 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4864d300-ee18-4954-9c04-9def79733651")
+	)
+	(wire
+		(pts
+			(xy 92.71 132.08) (xy 97.79 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49472a2f-1f47-4ab1-82f0-6975b5186b2b")
+	)
+	(wire
+		(pts
+			(xy 210.82 173.99) (xy 210.82 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a0bf172-dedb-4dd1-b442-b323301e1c7b")
 	)
 	(wire
 		(pts
@@ -4874,6 +4429,16 @@
 			(type default)
 		)
 		(uuid "4a2ad0ad-f0d3-5d26-9238-3f161a9531f5")
+	)
+	(wire
+		(pts
+			(xy 105.41 157.48) (xy 105.41 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b1979eb-7cf8-4643-9849-04d66020713f")
 	)
 	(wire
 		(pts
@@ -4917,6 +4482,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 163.83) (xy 200.66 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eca4861-8d88-4b55-9c47-144b424e4918")
+	)
+	(wire
+		(pts
 			(xy 311.15 149.86) (xy 308.61 149.86)
 		)
 		(stroke
@@ -4937,6 +4512,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 158.75) (xy 187.96 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5152a176-52c8-4bfa-9f61-728e1615f551")
+	)
+	(wire
+		(pts
 			(xy 48.26 137.16) (xy 48.26 134.62)
 		)
 		(stroke
@@ -4944,6 +4529,16 @@
 			(type default)
 		)
 		(uuid "5165511f-37ac-5125-9aec-04aa09125d4f")
+	)
+	(wire
+		(pts
+			(xy 92.71 163.83) (xy 97.79 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5268e89b-1e4e-4e19-bbfa-98a76c9dd3ca")
 	)
 	(wire
 		(pts
@@ -4964,16 +4559,6 @@
 			(type default)
 		)
 		(uuid "52803e34-5912-509b-85f3-2fb2f135f05a")
-	)
-	(wire
-		(pts
-			(xy 199.39 160.02) (xy 199.39 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55f49d33-4647-5983-8c67-dded81b96a95")
 	)
 	(wire
 		(pts
@@ -5017,6 +4602,36 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 140.97) (xy 105.41 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60bcca95-84ba-4b78-a11a-b1272b50777b")
+	)
+	(wire
+		(pts
+			(xy 184.15 153.67) (xy 184.15 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61300cd2-dd67-4009-a9c3-161085ce7c42")
+	)
+	(wire
+		(pts
+			(xy 200.66 165.1) (xy 203.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6156c300-2126-46b6-8bf7-1ced9968b9d0")
+	)
+	(wire
+		(pts
 			(xy 95.25 62.23) (xy 100.33 62.23)
 		)
 		(stroke
@@ -5027,13 +4642,13 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 160.02) (xy 194.31 162.56)
+			(xy 198.12 168.91) (xy 198.12 182.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "671719b9-f9c8-5e49-abce-e36c3fc9cd02")
+		(uuid "6572ddb7-3421-4cb4-92f5-120368fa6b38")
 	)
 	(wire
 		(pts
@@ -5067,6 +4682,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 157.48) (xy 97.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ea9f310-0f3e-4252-bc36-6e7c474da55d")
+	)
+	(wire
+		(pts
 			(xy 321.31 185.42) (xy 323.85 185.42)
 		)
 		(stroke
@@ -5074,6 +4699,16 @@
 			(type default)
 		)
 		(uuid "6eab850b-a46d-5c15-9258-7e84c9084400")
+	)
+	(wire
+		(pts
+			(xy 184.15 133.35) (xy 203.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ec4646f-c641-4da6-a36f-7a43823d4721")
 	)
 	(wire
 		(pts
@@ -5097,6 +4732,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 163.83) (xy 105.41 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7027a9fe-3faa-48ed-92a1-fa19a396619a")
+	)
+	(wire
+		(pts
 			(xy 260.35 185.42) (xy 262.89 185.42)
 		)
 		(stroke
@@ -5104,16 +4749,6 @@
 			(type default)
 		)
 		(uuid "70ff7e10-3f73-5431-8f0f-39476bc047fd")
-	)
-	(wire
-		(pts
-			(xy 91.44 160.02) (xy 91.44 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7260d174-c7a8-5d00-89f3-14d79a674477")
 	)
 	(wire
 		(pts
@@ -5127,13 +4762,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 149.86) (xy 184.15 147.32)
+			(xy 210.82 158.75) (xy 210.82 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "72dad8bd-24df-5e85-bd3a-9176ac085022")
+		(uuid "73708876-8c03-458b-896e-1a8f6df1ebde")
 	)
 	(wire
 		(pts
@@ -5167,6 +4802,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 181.61) (xy 105.41 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77d35a65-37bc-4433-b4b5-563b3a880c1b")
+	)
+	(wire
+		(pts
 			(xy 82.55 260.35) (xy 82.55 264.16)
 		)
 		(stroke
@@ -5174,6 +4819,16 @@
 			(type default)
 		)
 		(uuid "788be24e-056f-57bb-8cef-b8726653054f")
+	)
+	(wire
+		(pts
+			(xy 210.82 133.35) (xy 210.82 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78ea7be1-015e-45ff-a37f-b47f4ef7ba03")
 	)
 	(wire
 		(pts
@@ -5277,6 +4932,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 158.75) (xy 187.96 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92e75a8f-9d08-49a2-9adf-5a5400d17119")
+	)
+	(wire
+		(pts
 			(xy 302.26 80.01) (xy 302.26 77.47)
 		)
 		(stroke
@@ -5314,6 +4979,16 @@
 			(type default)
 		)
 		(uuid "94c3e8b7-e7ef-565e-a926-7c66714c905a")
+	)
+	(wire
+		(pts
+			(xy 198.12 182.88) (xy 203.2 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99314fa3-e7f7-4126-8dbd-7254131f1ae3")
 	)
 	(wire
 		(pts
@@ -5357,6 +5032,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 168.91) (xy 198.12 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a06eda72-112c-481c-8ca9-56b666b65a12")
+	)
+	(wire
+		(pts
 			(xy 298.45 83.82) (xy 295.91 83.82)
 		)
 		(stroke
@@ -5397,6 +5082,26 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 151.13) (xy 210.82 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a53bcd4d-ab55-4100-b867-fe70ae3888bd")
+	)
+	(wire
+		(pts
+			(xy 203.2 173.99) (xy 199.39 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a55dcdff-abd2-495d-9bec-038a98c62e9b")
+	)
+	(wire
+		(pts
 			(xy 256.54 232.41) (xy 256.54 229.87)
 		)
 		(stroke
@@ -5407,6 +5112,36 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 161.29) (xy 184.15 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a934801a-d054-4ce9-b07d-536838014915")
+	)
+	(wire
+		(pts
+			(xy 105.41 172.72) (xy 105.41 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a97fb3aa-ff7d-43ca-8599-87805ffae271")
+	)
+	(wire
+		(pts
+			(xy 92.71 140.97) (xy 97.79 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa47a09f-474f-4724-9013-c6615a8cd1c2")
+	)
+	(wire
+		(pts
 			(xy 25.4 255.27) (xy 25.4 260.35)
 		)
 		(stroke
@@ -5414,16 +5149,6 @@
 			(type default)
 		)
 		(uuid "ac82b2e4-4535-5db0-aac2-685ba4565bec")
-	)
-	(wire
-		(pts
-			(xy 93.98 160.02) (xy 93.98 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acea6e56-a4a7-5f4b-adaa-70563087e703")
 	)
 	(wire
 		(pts
@@ -5454,16 +5179,6 @@
 			(type default)
 		)
 		(uuid "af342aaf-fda7-50f3-a5b0-0c7798ec7c2d")
-	)
-	(wire
-		(pts
-			(xy 86.36 160.02) (xy 86.36 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afc4792a-70fe-5586-9174-2e6978085c96")
 	)
 	(wire
 		(pts
@@ -5527,6 +5242,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 142.24) (xy 210.82 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b77abd4b-bc3d-42a6-8a76-f749a6144735")
+	)
+	(wire
+		(pts
 			(xy 157.48 81.28) (xy 157.48 73.66)
 		)
 		(stroke
@@ -5547,23 +5272,33 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 160.02) (xy 83.82 162.56)
+			(xy 92.71 189.23) (xy 97.79 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc3140cf-7c0d-572d-a06d-8753163d08e2")
+		(uuid "bd9b1a0c-394f-4e59-b77f-82be0cf3aba1")
 	)
 	(wire
 		(pts
-			(xy 81.28 149.86) (xy 81.28 147.32)
+			(xy 200.66 163.83) (xy 200.66 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "be04c05c-f09a-58af-88dc-b63783ddf8cb")
+		(uuid "be5a24c3-606a-44cc-9f72-c97c210ea29c")
+	)
+	(wire
+		(pts
+			(xy 203.2 142.24) (xy 185.42 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0b7b9d3-c38a-4c49-9889-666e83adc4d0")
 	)
 	(wire
 		(pts
@@ -5587,6 +5322,26 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 181.61) (xy 97.79 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f4cfc3-d171-4cbc-abb7-b763a47304af")
+	)
+	(wire
+		(pts
+			(xy 105.41 127) (xy 105.41 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c499283f-d940-4577-a597-75b174d59a7f")
+	)
+	(wire
+		(pts
 			(xy 35.56 157.48) (xy 33.02 157.48)
 		)
 		(stroke
@@ -5594,16 +5349,6 @@
 			(type default)
 		)
 		(uuid "c5025b0f-0c70-537e-868b-9fb6395da337")
-	)
-	(wire
-		(pts
-			(xy 201.93 160.02) (xy 201.93 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c93fc600-17b8-5abb-8229-be5cc10992ee")
 	)
 	(wire
 		(pts
@@ -5674,16 +5419,6 @@
 			(type default)
 		)
 		(uuid "d0eb7aa9-a9ae-5c3c-a3f5-3cf6bdd7460f")
-	)
-	(wire
-		(pts
-			(xy 189.23 160.02) (xy 189.23 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2e67606-408a-56d5-87b0-76a998399ba1")
 	)
 	(wire
 		(pts
@@ -5847,16 +5582,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 160.02) (xy 186.69 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9466876-6275-545e-9629-27a5686d2a91")
-	)
-	(wire
-		(pts
 			(xy 238.76 232.41) (xy 238.76 229.87)
 		)
 		(stroke
@@ -5874,6 +5599,46 @@
 			(type default)
 		)
 		(uuid "eafad1c0-0ed9-5542-8379-59f77dc09c7d")
+	)
+	(wire
+		(pts
+			(xy 105.41 132.08) (xy 105.41 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb860062-383a-4963-b74e-c6c5d4648e22")
+	)
+	(wire
+		(pts
+			(xy 199.39 166.37) (xy 184.15 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec113f45-2557-488f-960f-af6c99ac3c9e")
+	)
+	(wire
+		(pts
+			(xy 185.42 142.24) (xy 185.42 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9d7a73-82f6-4241-bdde-8eae1679a9ca")
+	)
+	(wire
+		(pts
+			(xy 186.69 151.13) (xy 203.2 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef345e8d-0337-40aa-af3e-3e336fc8f643")
 	)
 	(wire
 		(pts
@@ -5926,7 +5691,7 @@
 		(uuid "ff0f2b4f-ecc3-53a6-a233-bfc7a05a9612")
 	)
 	(label "BTN_SPARE1"
-		(at 99.06 162.56 270)
+		(at 92.71 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6026,7 +5791,7 @@
 		(uuid "1f0150bc-7ce1-5080-a57b-fab2f01db970")
 	)
 	(label "BTN_A"
-		(at 184.15 162.56 270)
+		(at 184.15 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6036,7 +5801,7 @@
 		(uuid "1fbf10b1-8712-57c2-a5cb-169c6051fd98")
 	)
 	(label "BTN_L3"
-		(at 93.98 162.56 270)
+		(at 92.71 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6086,7 +5851,7 @@
 		(uuid "2a7aa134-8790-5526-9e1a-0080b52a088a")
 	)
 	(label "BTN_LEFT"
-		(at 86.36 162.56 270)
+		(at 92.71 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6126,7 +5891,7 @@
 		(uuid "3982ac3c-6bb0-5ee0-b48f-927f6d3b0305")
 	)
 	(label "BTN_R1"
-		(at 194.31 162.56 270)
+		(at 184.15 163.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6296,7 +6061,7 @@
 		(uuid "78d8e2b7-da77-57b9-9dac-5645dfbee706")
 	)
 	(label "BTN_R3"
-		(at 196.85 162.56 270)
+		(at 184.15 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6306,7 +6071,7 @@
 		(uuid "80c1d286-3c7b-576b-938a-3397dde99f71")
 	)
 	(label "BTN_B"
-		(at 186.69 162.56 270)
+		(at 184.15 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6406,7 +6171,7 @@
 		(uuid "9522b9c0-1867-51d2-8f2b-0190a6d4f0ee")
 	)
 	(label "BTN_SPARE2"
-		(at 201.93 162.56 270)
+		(at 184.15 171.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6416,7 +6181,7 @@
 		(uuid "9f756bdd-eff3-5a0e-9ec2-080e16a747d6")
 	)
 	(label "BTN_PAUSE"
-		(at 199.39 162.56 270)
+		(at 184.15 168.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6476,7 +6241,7 @@
 		(uuid "b0a61b63-3ef7-5f41-a404-1b95fb6801b1")
 	)
 	(label "BTN_X"
-		(at 189.23 162.56 270)
+		(at 184.15 158.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6506,7 +6271,7 @@
 		(uuid "b47cbed9-71a5-518f-a06a-2ddc41e6ed87")
 	)
 	(label "BTN_DOWN"
-		(at 83.82 162.56 270)
+		(at 92.71 181.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6526,7 +6291,7 @@
 		(uuid "b9f2f065-007a-5660-ad7f-e7ff56582b14")
 	)
 	(label "BTN_Y"
-		(at 191.77 162.56 270)
+		(at 184.15 161.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6536,7 +6301,7 @@
 		(uuid "ba7fbff3-452b-5e5a-98db-be69fc4e8c7d")
 	)
 	(label "BTN_RIGHT"
-		(at 88.9 162.56 270)
+		(at 92.71 163.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6636,7 +6401,7 @@
 		(uuid "db6cec56-1552-5472-bce3-4fb2a6237840")
 	)
 	(label "BTN_UP"
-		(at 81.28 162.56 270)
+		(at 92.71 189.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6726,7 +6491,7 @@
 		(uuid "ec84f908-2cb9-5669-be84-56476357f146")
 	)
 	(label "BTN_L1"
-		(at 91.44 162.56 270)
+		(at 92.71 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6746,7 +6511,7 @@
 		(uuid "f0d81a90-0f2b-5019-9e02-a781edfef97a")
 	)
 	(label "BTN_SELECT"
-		(at 96.52 162.56 270)
+		(at 92.71 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8017,6 +7782,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 189.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2687de79-8e9b-4735-8cb9-651f53e03012")
+		(property "Reference" "R1"
+			(at 100.3299 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 191.008 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a82d5555-01e6-454f-8990-0f485b6af1a7")
+		)
+		(pin "1"
+			(uuid "cf3daab3-c704-4fd9-ba2f-b5fb6befe7e4")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:C")
 		(at 248.92 40.64 0)
 		(unit 1)
@@ -8847,6 +8693,168 @@
 	)
 	(symbol
 		(lib_id "EVK:R")
+		(at 207.01 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cbe78bc-e9b7-486e-b483-94007de95538")
+		(property "Reference" "R10"
+			(at 205.7399 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 144.018 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cef7887d-a076-4bc6-b2a7-231494d27016")
+		)
+		(pin "2"
+			(uuid "969ab245-f342-4f37-8ff0-96e17796e266")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e9c6ae7-683b-42c7-9d9a-69c94a2d2bc4")
+		(property "Reference" "R6"
+			(at 100.3299 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 151.638 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa9bd73f-c384-4851-9a0b-c1241259a611")
+		)
+		(pin "2"
+			(uuid "4012ba80-168c-4cd9-8598-529f9cd9071c")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
 		(at 177.8 237.49 0)
 		(unit 1)
 		(body_style 1)
@@ -8934,6 +8942,84 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:+3V3")
+		(at 210.82 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42a79677-e6df-4b99-92bb-f47f271aeb0d")
+		(property "Reference" "#PWR054"
+			(at 210.82 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 210.82 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 210.82 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98a69d0d-7b7d-4efe-9ad3-687e0c33b9b2")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -9430,6 +9516,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 140.97 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53fbaab0-de25-4b22-b5e1-0efaa8bcf660")
+		(property "Reference" "R7"
+			(at 100.3299 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 142.748 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70eacf57-1e5a-4d04-9637-63acd3bf0f57")
+		)
+		(pin "2"
+			(uuid "e96bed37-ca4c-4d4a-92eb-70e0b5b1edb8")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:SW_Push")
 		(at 255.27 167.64 0)
 		(unit 1)
@@ -9604,6 +9771,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "589ab785-01ed-47c3-bb0e-44df0e271d28")
+		(property "Reference" "R18"
+			(at 205.7399 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 166.878 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6f70451-33f9-456a-8988-072a9d15b8ad")
+		)
+		(pin "2"
+			(uuid "8dfbdce1-8195-4144-acaf-fa0961387144")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:+3V3")
 		(at 157.48 30.48 0)
 		(unit 1)
@@ -9758,86 +10006,6 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EVK:+3V3")
-		(at 81.28 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59760903-4951-5aae-96f2-dafd0c20e0ac")
-		(property "Reference" "#PWR021"
-			(at 84.78 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 78.98 142.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "814a06e6-d412-52cd-af4b-05db0a9ce25b")
-		)
-		(instances
-			(project "joystick-evk"
-				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10491,86 +10659,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EVK:+3V3")
-		(at 184.15 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6696baf4-967a-5e95-93b1-a9832296bf10")
-		(property "Reference" "#PWR026"
-			(at 187.65 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 181.85 142.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 184.15 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a17cee4-1696-5887-b760-61d2ef98bc4d")
-		)
-		(instances
-			(project "joystick-evk"
-				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "EVK:GND")
 		(at 238.76 242.57 0)
 		(unit 1)
@@ -10927,121 +11015,6 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EVK:R_Network08")
-		(at 91.44 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "79291793-7775-586c-ba3a-5172ac81fed9")
-		(property "Reference" "RN1"
-			(at 84.26 147.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "8x 10k"
-			(at 91.26 147.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "EVK:R_Array_SIP9"
-			(at 91.44 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 91.44 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Resistor network 10k, 9-pin SIP, bussed (A09-103)"
-			(at 91.44 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "405cee45-a8fa-5963-abda-10b436fbff46")
-		)
-		(pin "2"
-			(uuid "49d84e27-5603-520b-a578-b04e9824b4a5")
-		)
-		(pin "3"
-			(uuid "0788dd12-2824-5b50-8325-18d7aa35719c")
-		)
-		(pin "4"
-			(uuid "7e25c014-2e12-5cef-a7c0-ade5d20cd3aa")
-		)
-		(pin "5"
-			(uuid "452f845a-b023-580d-addc-f6e202dc1125")
-		)
-		(pin "6"
-			(uuid "ab8bbaf0-5102-5ba8-9e97-13a706fee177")
-		)
-		(pin "7"
-			(uuid "075e2483-b118-5a1f-8e3b-08d4ac981297")
-		)
-		(pin "8"
-			(uuid "d1af2e20-fae1-515b-95f9-17d62bc45095")
-		)
-		(pin "9"
-			(uuid "837b5f56-7d72-5080-9be5-9824f328e643")
-		)
-		(instances
-			(project "joystick-evk"
-				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
-					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -11665,6 +11638,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e8d9682-86da-4020-a0f9-2b99af215489")
+		(property "Reference" "R20"
+			(at 205.7399 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 184.658 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c66ff606-9335-4a3b-a472-dd37f4fb6eca")
+		)
+		(pin "2"
+			(uuid "a17da4be-2ea7-40f5-a6f4-60fd686ab159")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:+3V3")
 		(at 91.44 256.54 0)
 		(unit 1)
@@ -12097,6 +12151,87 @@
 	)
 	(symbol
 		(lib_id "EVK:R")
+		(at 207.01 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98199d5f-fb5d-44a4-a20a-9dbd582c1137")
+		(property "Reference" "R9"
+			(at 205.7399 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 135.128 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "038c8a4b-49b4-4401-a718-8019fd360eaa")
+		)
+		(pin "2"
+			(uuid "b8af6cf2-90e2-4297-9b47-258872acd0e5")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
 		(at 35.56 240.03 0)
 		(unit 1)
 		(body_style 1)
@@ -12190,6 +12325,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c8cc244-66ba-4e21-bc8b-e4cc4acf9157")
+		(property "Reference" "R8"
+			(at 100.3299 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 133.858 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a7b2ad7-9608-4f72-b43f-f2c1adb7d720")
+		)
+		(pin "2"
+			(uuid "7d554c1d-5f9a-48a6-a701-ed06710a34ff")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:GND")
 		(at 144.78 78.74 0)
 		(unit 1)
@@ -12264,6 +12480,87 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "#PWR008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 181.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d8f9fbb-9c1a-49c7-9307-d42efe21d9c7")
+		(property "Reference" "R2"
+			(at 100.3299 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 183.388 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "212365e5-6313-49af-b595-0f4bf9b3b249")
+		)
+		(pin "2"
+			(uuid "e3abd309-3255-4afc-a1b9-d7419ded8528")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -12774,6 +13071,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac1aa853-9464-4840-8401-59610e102287")
+		(property "Reference" "R4"
+			(at 100.3299 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 165.608 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48f7bf3c-e803-4bfa-b3c2-eed514d15e12")
+		)
+		(pin "2"
+			(uuid "e0457554-8038-412c-b057-d7a3c1b264e5")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:SW_Push")
 		(at 255.27 149.86 0)
 		(unit 1)
@@ -12862,6 +13240,87 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 101.6 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b16b1835-4b22-4190-b49c-2a74d84eac56")
+		(property "Reference" "R5"
+			(at 100.3299 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.648 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 159.258 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0b49ffaf-540a-4a31-aa3c-bc8762c209b3")
+		)
+		(pin "1"
+			(uuid "f4c0e98a-3c85-4864-bb4b-7a0c2f6ef88b")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -13850,6 +14309,87 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc972d3a-0c91-4761-8c6b-a542c2287e2a")
+		(property "Reference" "R16"
+			(at 205.7399 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 152.908 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f101369-2c54-4b45-b82a-4a4ddf17b5a9")
+		)
+		(pin "2"
+			(uuid "8530898f-dc88-4320-a84c-f95e83ace7a8")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -14948,6 +15488,87 @@
 		)
 	)
 	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec4be635-adc9-467c-8c58-7448b0ccd335")
+		(property "Reference" "R21"
+			(at 205.7399 187.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 187.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 192.278 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bdbad51e-2d6e-441d-9dc2-cd5fda26a1a7")
+		)
+		(pin "1"
+			(uuid "073d911a-c929-4056-89ab-6102f1345b9b")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EVK:GND")
 		(at 289.56 233.68 0)
 		(unit 1)
@@ -15022,6 +15643,87 @@
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
 					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecca5fbd-1473-4683-9559-58ec143db334")
+		(property "Reference" "R19"
+			(at 205.7399 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 175.768 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18ba3bec-49ba-4eaa-b37e-859a4016d74b")
+		)
+		(pin "2"
+			(uuid "601422b1-3615-44e5-82ce-9f20a8ca7dc7")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -15122,8 +15824,8 @@
 		)
 	)
 	(symbol
-		(lib_id "EVK:R_Network08")
-		(at 194.31 154.94 0)
+		(lib_id "EVK:R")
+		(at 101.6 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15131,9 +15833,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fd422136-37d8-5142-80a0-ca0c8187ae91")
-		(property "Reference" "RN2"
-			(at 187.13 147.5 0)
+		(uuid "f3217c04-c1c6-48bf-8336-bca8f054cfa3")
+		(property "Reference" "R3"
+			(at 100.3299 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15143,8 +15845,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8x 10k"
-			(at 194.13 147.5 0)
+		(property "Value" "10k"
+			(at 104.648 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15154,8 +15856,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EVK:R_Array_SIP9"
-			(at 194.31 154.94 0)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 101.6 174.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15163,23 +15865,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 154.94 0)
+			(at 101.6 172.72 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 194.31 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15188,8 +15878,8 @@
 				)
 			)
 		)
-		(property "Part" "Resistor network 10k, 9-pin SIP, bussed (A09-103)"
-			(at 194.31 154.94 0)
+		(property "Description" "Resistor"
+			(at 101.6 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15197,40 +15887,177 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(pin "1"
-			(uuid "883083a3-4df0-5826-bcdb-da511652d465")
+			(uuid "f9747068-aa37-4c62-bdd4-12b946004de2")
 		)
 		(pin "2"
-			(uuid "955a5101-57ca-53b2-8eb0-410097e3a94f")
-		)
-		(pin "3"
-			(uuid "f83900d0-4c5b-5272-8705-68532dfecd70")
-		)
-		(pin "4"
-			(uuid "323d843a-dada-5a99-bd84-a24a1194d58a")
-		)
-		(pin "5"
-			(uuid "b3e53c6d-58f9-5729-8587-3e0b5c4222ce")
-		)
-		(pin "6"
-			(uuid "274b34c5-57d8-540c-81aa-636c04199bde")
-		)
-		(pin "7"
-			(uuid "e4d3e8c4-6251-5581-91bf-6f3d5b7ef657")
-		)
-		(pin "8"
-			(uuid "df3f4b5f-6b15-59e5-a664-5a98cd82901f")
-		)
-		(pin "9"
-			(uuid "c72f6c77-efc3-5055-9cbf-ece9e6b94e8c")
+			(uuid "aaeca631-f760-4e2f-8cae-a47dba193e71")
 		)
 		(instances
 			(project "joystick-evk"
 				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
-					(reference "RN2")
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:+3V3")
+		(at 105.41 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f51be0a1-8c85-4db6-8b97-e7975df5672f")
+		(property "Reference" "#PWR053"
+			(at 105.41 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 105.41 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 105.41 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8f6f484-ffd8-4e33-800b-6e3da0690438")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVK:R")
+		(at 207.01 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd5a1902-f92f-4fba-b4be-4131a5b9e871")
+		(property "Reference" "R17"
+			(at 205.7399 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.058 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVK:R_Axial_P7.62mm"
+			(at 207.01 160.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 207.01 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d5f85d97-b7f8-4f10-ac4d-2520be6e5e5f")
+		)
+		(pin "1"
+			(uuid "eed3e143-82a4-4747-ad0e-3e1853d09327")
+		)
+		(instances
+			(project "joystick-evk"
+				(path "/8265c1eb-c133-5642-8dbd-3a722d494f44"
+					(reference "R17")
 					(unit 1)
 				)
 			)
